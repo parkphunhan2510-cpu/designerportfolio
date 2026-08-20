@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Ứng tuyển Chuyên viên Thiết kế Slide | SslideDesign</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Be Vietnam Pro"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            500: '#2563eb',
+                            600: '#1d4ed8',
+                            700: '#1e40af',
+                            900: '#0f172a',
+                        },
+                        accent: '#06b6d4'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #2563eb 0%, #06b6d4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased font-sans selection:bg-blue-500 selection:text-white">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-card border-b border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-cyan-500 flex items-center justify-center text-white font-bold text-xl shadow-md shadow-blue-500/20 group-hover:scale-105 transition-transform">
+                    SD
+                </div>
+                <div>
+                    <span class="font-bold text-lg text-slate-900 block leading-none">PORTFOLIO ỨNG VIÊN</span>
+                    <span class="text-xs text-blue-600 font-semibold">Chuyên viên Thiết kế Slide @ SslideDesign</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-slate-600">
+                <a href="#about" class="hover:text-blue-600 transition-colors">Về tôi</a>
+                <a href="#alignment" class="hover:text-blue-600 transition-colors">Độ phù hợp JD</a>
+                <a href="#projects" class="hover:text-blue-600 transition-colors">Dự án mẫu thực hiện</a>
+                <a href="#transformation" class="hover:text-blue-600 transition-colors">Case Study Redesign</a>
+                <a href="#commitment" class="hover:text-blue-600 transition-colors">Cam kết làm việc</a>
+            </nav>
+
+            <a href="#contact" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-blue-600 hover:bg-blue-700 text-white font-medium text-sm transition-all shadow-md shadow-blue-500/20">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                Ứng tuyển ngay
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="about" class="pt-32 pb-20 md:pt-40 md:pb-28 relative overflow-hidden bg-gradient-to-b from-blue-50/60 via-slate-50 to-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100/90 border border-blue-200 text-blue-700 text-xs font-semibold uppercase tracking-wider">
+                        <span class="w-2 h-2 rounded-full bg-blue-600 animate-pulse"></span>
+                        Ứng viên Chuyên viên Thiết kế Slide
+                    </div>
+
+                    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 leading-tight tracking-tight">
+                        Biến nội dung thô thành <span class="gradient-text">Slide Trực quan, Dễ nhìn & Chuyên nghiệp</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+                        Kính gửi bộ phận Tuyển dụng **SslideDesign**! Dù không xuất phát từ chuyên ngành thiết kế, tôi đã chủ động rèn luyện tư duy **bố cục (layout), phối màu, typography** và sử dụng thành thạo **Canva & PowerPoint**. Thế mạnh của tôi là tinh thần cẩn thận, cởi mở tiếp nhận feedback và cam kết trách nhiệm cao nhất với deadline.
+                    </p>
+
+                    <div class="p-4 bg-white rounded-xl border border-blue-100 shadow-sm flex items-start gap-3 text-xs sm:text-sm text-slate-700">
+                        <div class="p-2 rounded-lg bg-blue-50 text-blue-600 shrink-0">
+                            <i data-lucide="sparkles" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <strong class="text-slate-900 block font-semibold mb-0.5">Giá trị tôi mang tới cho SslideDesign:</strong>
+                            Khả năng chuyển hóa văn bản phức tạp thành infographic dễ đọng lại thông tin, cẩn thận trong từng chi tiết lề, căn chỉnh font chữ và màu sắc chuẩn nhận diện.
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-4 pt-2">
+                        <a href="#projects" class="px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm shadow-lg shadow-blue-500/30 transition-all flex items-center gap-2">
+                            Xem các dự án slide tôi làm
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#transformation" class="px-6 py-3.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 font-semibold text-sm transition-all flex items-center gap-2">
+                            <i data-lucide="refresh-cw" class="w-4 h-4 text-blue-600"></i>
+                            Xem Case Study Redesign (Trước/Sau)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Card Visual -->
+                <div class="lg:col-span-5">
+                    <div class="relative">
+                        <div class="absolute -top-6 -left-6 w-64 h-64 bg-blue-400/20 rounded-full blur-3xl"></div>
+                        <div class="absolute -bottom-6 -right-6 w-64 h-64 bg-cyan-400/20 rounded-full blur-3xl"></div>
+
+                        <div class="relative bg-white rounded-2xl shadow-xl border border-slate-200 p-5 space-y-4">
+                            <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+                                <span class="text-xs font-bold text-blue-600 uppercase tracking-widest">Skill Mindset Card</span>
+                                <span class="text-[11px] bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full font-medium">Tự học & Thực chiến</span>
+                            </div>
+
+                            <div class="space-y-3">
+                                <div class="p-3 bg-slate-50 rounded-xl flex items-center gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-blue-600 text-white flex items-center justify-center shrink-0 font-bold">
+                                        <i data-lucide="check" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-slate-900">Thành thạo Canva & PowerPoint</div>
+                                        <div class="text-[11px] text-slate-500">Master layout, font pairing, icon vector, màu sắc</div>
+                                    </div>
+                                </div>
+
+                                <div class="p-3 bg-slate-50 rounded-xl flex items-center gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-cyan-600 text-white flex items-center justify-center shrink-0 font-bold">
+                                        <i data-lucide="layout-grid" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-slate-900">Tư duy Trực quan hóa (Infographic)</div>
+                                        <div class="text-[11px] text-slate-500">Xử lý bảng biểu, số liệu thành diagram dễ nhìn</div>
+                                    </div>
+                                </div>
+
+                                <div class="p-3 bg-slate-50 rounded-xl flex items-center gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-emerald-600 text-white flex items-center justify-center shrink-0 font-bold">
+                                        <i data-lucide="clock" class="w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs font-bold text-slate-900">Cẩn thận & Tôn trọng Deadline</div>
+                                        <div class="text-[11px] text-slate-500">Tiếp nhận feedback cởi mở, bàn giao đúng hẹn 100%</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="p-3 bg-blue-50/80 border border-blue-100 rounded-xl text-center text-xs text-blue-800 font-medium">
+                                "Sẵn sàng làm bài Test năng lực thực tế để chứng minh kỹ năng"
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Match with Job Description Section -->
+    <section id="alignment" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-100">
+                    Đối chiếu yêu cầu công việc (JD Match)
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
+                    Năng lực cá nhân đáp ứng từng yêu cầu tuyển dụng
+                </h2>
+                <p class="text-slate-600 text-sm">
+                    SslideDesign tìm kiếm điều gì - Tôi đáp ứng như thế nào:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Point 1 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-400 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center mb-4 font-bold">
+                        1
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-2">Thành thạo PowerPoint / Canva</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Sử dụng linh hoạt Canva Pro và PowerPoint để dàn trang, chỉnh sửa slide master, phối kết hợp icon vector, hình ảnh sắc nét và xuất file chất lượng cao.
+                    </p>
+                </div>
+
+                <!-- Point 2 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-400 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-cyan-600 text-white flex items-center justify-center mb-4 font-bold">
+                        2
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-2">Bố cục, Phối màu & Typography</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Áp dụng tư duy phân cấp thông tin (Visual Hierarchy), quy tắc 60-30-10 trong màu sắc, căn chỉnh lề lưới (Grid System) để tạo sự thoáng mắt, chuẩn nghiệp vụ.
+                    </p>
+                </div>
+
+                <!-- Point 3 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-400 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center mb-4 font-bold">
+                        3
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-2">Biến chữ thô thành Infographic</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Tách keypoint từ các đoạn văn bản dài, biểu diễn lại dưới dạng quy trình (timeline), sơ đồ so sánh hoặc biểu đồ trực quan giúp người xem dễ nắm bắt.
+                    </p>
+                </div>
+
+                <!-- Point 4 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-400 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center mb-4 font-bold">
+                        4
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-2">Chỉnh sửa theo Feedback cẩn thận</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Luôn rà soát cẩn thận lỗi chính tả, khoảng cách font chữ, tính đồng bộ toàn bài khi có phản hồi từ khách hàng hoặc người quản lý.
+                    </p>
+                </div>
+
+                <!-- Point 5 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-400 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-amber-600 text-white flex items-center justify-center mb-4 font-bold">
+                        5
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-2">Trách nhiệm tuyệt đối với Deadline</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Báo cáo tiến độ chủ động, phân bổ thời gian thực hiện hợp lý để luôn hoàn thành slide đúng hạn cam kết, không làm ảnh hưởng tiến độ team.
+                    </p>
+                </div>
+
+                <!-- Point 6 -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-400 transition-all">
+                    <div class="w-10 h-10 rounded-xl bg-rose-600 text-white flex items-center justify-center mb-4 font-bold">
+                        6
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base mb-2">Sáng tạo Template Slide dùng lại</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Biết cách xây dựng hệ thống bộ Slide mẫu (Master Layouts) linh hoạt cho nhiều ngành nghề khác nhau (Kinh doanh, Giáo dục, Pitch Deck).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Projects Showcase -->
+    <section id="projects" class="py-20 bg-slate-100/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-100">
+                    Sản phẩm thực chiến
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
+                    Các dự án Slide tôi đã thực hiện
+                </h2>
+                <p class="text-slate-600 text-sm">
+                    Các bộ slide dưới đây được thiết kế hoàn toàn dựa trên tư duy xử lý bố cục, infographic và đồng bộ màu sắc.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Project 1: Passion Project -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="aspect-[16/10] bg-slate-900 relative overflow-hidden flex items-center justify-center p-6">
+                            <div class="absolute inset-0 bg-gradient-to-tr from-blue-900 via-slate-900 to-cyan-900 p-6 flex flex-col justify-between">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-[10px] bg-blue-500/20 text-blue-300 border border-blue-400/30 px-2 py-0.5 rounded font-bold uppercase">Pitch Deck Proposal</span>
+                                    <span class="text-[10px] text-slate-400">Canva & PPT</span>
+                                </div>
+                                <div class="space-y-1">
+                                    <span class="text-xs text-cyan-400 font-bold uppercase tracking-wider">Business Plan</span>
+                                    <h4 class="text-lg font-bold text-white leading-tight">Slide Kế Hoạch Ra Mắt Thương Hiệu F&B</h4>
+                                    <p class="text-[11px] text-slate-300">Layout tối giản, xử lý hình ảnh sản phẩm & lộ trình 5 bước</p>
+                                </div>
+                                <div class="flex gap-1.5">
+                                    <div class="h-1 flex-1 bg-cyan-400 rounded"></div>
+                                    <div class="h-1 flex-1 bg-slate-700 rounded"></div>
+                                    <div class="h-1 flex-1 bg-slate-700 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-5 space-y-2">
+                            <h3 class="font-bold text-slate-900 text-base group-hover:text-blue-600 transition-colors">
+                                Bộ Slide Đề Xuất Kế Hoạch Kinh Doanh
+                            </h3>
+                            <p class="text-slate-600 text-xs leading-relaxed">
+                                Tối ưu hóa bảng nghiên cứu đối thủ & số liệu doanh thu dự kiến thành biểu đồ cột và infographic trực quan.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500 mt-auto">
+                        <span class="font-medium text-slate-600">Công cụ: Canva Pro</span>
+                        <span class="text-blue-600 font-bold flex items-center gap-1">8 Slide Demo</span>
+                    </div>
+                </div>
+
+                <!-- Project 2: Report Infographic -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="aspect-[16/10] bg-slate-900 relative overflow-hidden flex items-center justify-center p-6">
+                            <div class="absolute inset-0 bg-gradient-to-tr from-slate-950 via-indigo-950 to-slate-900 p-6 flex flex-col justify-between">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-[10px] bg-indigo-500/20 text-indigo-300 border border-indigo-400/30 px-2 py-0.5 rounded font-bold uppercase">Report & Data</span>
+                                    <span class="text-[10px] text-slate-400">PowerPoint</span>
+                                </div>
+                                <div class="space-y-1">
+                                    <span class="text-xs text-indigo-400 font-bold uppercase tracking-wider">Market Analysis</span>
+                                    <h4 class="text-lg font-bold text-white leading-tight">Slide Báo Cáo Xu Hướng Tiêu Dùng 2026</h4>
+                                    <p class="text-[11px] text-slate-300">Infographic trực quan hóa khảo sát hành vi khách hàng</p>
+                                </div>
+                                <div class="flex gap-1.5">
+                                    <div class="h-1 flex-1 bg-indigo-500 rounded"></div>
+                                    <div class="h-1 flex-1 bg-indigo-500 rounded"></div>
+                                    <div class="h-1 flex-1 bg-slate-700 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-5 space-y-2">
+                            <h3 class="font-bold text-slate-900 text-base group-hover:text-blue-600 transition-colors">
+                                Slide Báo Cáo Phân Tích Xu Hướng
+                            </h3>
+                            <p class="text-slate-600 text-xs leading-relaxed">
+                                Sử dụng hệ thống Icon đồng bộ, sơ đồ quy trình dạng đường tròn và bảng phân tích SWOT đẹp mắt.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500 mt-auto">
+                        <span class="font-medium text-slate-600">Công cụ: PowerPoint</span>
+                        <span class="text-blue-600 font-bold flex items-center gap-1">10 Slide Demo</span>
+                    </div>
+                </div>
+
+                <!-- Project 3: Master Template -->
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between group">
+                    <div>
+                        <div class="aspect-[16/10] bg-slate-900 relative overflow-hidden flex items-center justify-center p-6">
+                            <div class="absolute inset-0 bg-gradient-to-tr from-cyan-950 via-slate-900 to-blue-950 p-6 flex flex-col justify-between">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-[10px] bg-cyan-500/20 text-cyan-300 border border-cyan-400/30 px-2 py-0.5 rounded font-bold uppercase">Template Kit</span>
+                                    <span class="text-[10px] text-slate-400">Canva / PPT</span>
+                                </div>
+                                <div class="space-y-1">
+                                    <span class="text-xs text-cyan-400 font-bold uppercase tracking-wider">Corporate Layouts</span>
+                                    <h4 class="text-lg font-bold text-white leading-tight">Bộ Slide Template Đa Năng Cho Doanh Nghiệp</h4>
+                                    <p class="text-[11px] text-slate-300">Chuẩn hóa Font, Bảng màu & Layout dễ dàng thay thế chữ</p>
+                                </div>
+                                <div class="flex gap-1.5">
+                                    <div class="h-1 flex-1 bg-cyan-400 rounded"></div>
+                                    <div class="h-1 flex-1 bg-cyan-400 rounded"></div>
+                                    <div class="h-1 flex-1 bg-cyan-400 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-5 space-y-2">
+                            <h3 class="font-bold text-slate-900 text-base group-hover:text-blue-600 transition-colors">
+                                Bộ Mẫu Master Slide Doanh Nghiệp
+                            </h3>
+                            <p class="text-slate-600 text-xs leading-relaxed">
+                                Xây dựng sẵn 12 khung layout cơ bản (Trang bìa, Mục lục, Đội ngũ, Dịch vụ, Biểu đồ tài chính, Cảm ơn) dễ tái sử dụng.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="p-5 pt-0 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500 mt-auto">
+                        <span class="font-medium text-slate-600">Công cụ: Canva & PPT</span>
+                        <span class="text-blue-600 font-bold flex items-center gap-1">12 Master Layouts</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Before / After Redesign -->
+    <section id="transformation" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-100">
+                    Thử thách Redesign
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
+                    Minh chứng năng lực biến đổi Slide (Trước & Sau)
+                </h2>
+                <p class="text-slate-600 text-sm">
+                    Xem cách tôi chuyển hóa một slide chứa văn bản thô dài thành một slide trình bày trực quan, phân cấp thông tin rõ ràng.
+                </p>
+            </div>
+
+            <div class="bg-slate-900 rounded-3xl p-6 sm:p-10 text-white shadow-2xl">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                    
+                    <!-- BEFORE: Raw Text -->
+                    <div class="space-y-3 flex flex-col">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded bg-red-500/20 text-red-400 text-xs font-bold border border-red-500/30 flex items-center gap-1.5">
+                                <i data-lucide="x-circle" class="w-4 h-4"></i>
+                                TRƯỚC: Nội dung thô từ Brief
+                            </span>
+                            <span class="text-[11px] text-slate-400">Nhiều chữ, khó đọc trong 3 giây</span>
+                        </div>
+                        <div class="bg-slate-800 rounded-2xl p-6 border border-slate-700 font-sans text-slate-300 text-xs space-y-3 flex-1 flex flex-col justify-center">
+                            <div class="text-sm font-bold text-slate-100 uppercase border-b border-slate-700 pb-2">NÂNG CAO HIỆU QUẢ THUYẾT TRÌNH BẰNG SLIDE</div>
+                            <p>• Để bài thuyết trình thành công thì slide đóng vai trò rất quan trọng giúp truyền tải thông điệp nhanh chóng.</p>
+                            <p>• Cần chú ý lựa chọn màu sắc đồng bộ với thương hiệu, không dùng quá nhiều font chữ gây rối mắt.</p>
+                            <p>• Sắp xếp bố cục theo dạng cột hoặc sơ đồ để thay thế cho các đoạn văn dài lê thê.</p>
+                            <p>• Luôn hoàn thiện bài đúng deadline để kiểm tra lại lỗi chính tả trước khi trình chiếu.</p>
+                        </div>
+                    </div>
+
+                    <!-- AFTER: Redesigned Visual -->
+                    <div class="space-y-3 flex flex-col">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded bg-emerald-500/20 text-emerald-400 text-xs font-bold border border-emerald-500/30 flex items-center gap-1.5">
+                                <i data-lucide="check-circle" class="w-4 h-4"></i>
+                                SAU: Đã Thiết Kế Lại (Redesign)
+                            </span>
+                            <span class="text-[11px] text-cyan-400 font-semibold">Tối ưu Layout Grid & Visual Hierarchy</span>
+                        </div>
+                        <div class="bg-gradient-to-br from-slate-950 via-blue-950 to-slate-900 rounded-2xl p-6 border border-blue-500/30 flex-1 flex flex-col justify-between space-y-4">
+                            <div>
+                                <span class="text-[10px] text-cyan-400 font-bold uppercase tracking-widest block">PRESENTATION TIPS</span>
+                                <h4 class="text-lg font-bold text-white">3 Nguyên Tắc Slide Chuyên Nghiệp</h4>
+                            </div>
+
+                            <div class="grid grid-cols-3 gap-2">
+                                <div class="bg-white/5 backdrop-blur p-3 rounded-xl border border-white/10 text-center">
+                                    <div class="w-7 h-7 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center mx-auto mb-2 text-xs font-bold">01</div>
+                                    <div class="text-xs font-bold text-white mb-1">Màu Đồng Bộ</div>
+                                    <div class="text-[10px] text-slate-400">Tối đa 3 màu chủ đạo chuẩn thương hiệu</div>
+                                </div>
+
+                                <div class="bg-white/5 backdrop-blur p-3 rounded-xl border border-white/10 text-center">
+                                    <div class="w-7 h-7 rounded-lg bg-cyan-500/20 text-cyan-400 flex items-center justify-center mx-auto mb-2 text-xs font-bold">02</div>
+                                    <div class="text-xs font-bold text-white mb-1">Chia Layout</div>
+                                    <div class="text-[10px] text-slate-400">Thay văn bản bằng dạng cột & Infographic</div>
+                                </div>
+
+                                <div class="bg-white/5 backdrop-blur p-3 rounded-xl border border-white/10 text-center">
+                                    <div class="w-7 h-7 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto mb-2 text-xs font-bold">03</div>
+                                    <div class="text-xs font-bold text-white mb-1">Đúng Deadline</div>
+                                    <div class="text-[10px] text-slate-400">Rà soát cẩn thận lỗi chính tả & căn chỉnh</div>
+                                </div>
+                            </div>
+
+                            <div class="text-[10px] text-slate-400 border-t border-white/10 pt-2 flex justify-between">
+                                <span>Tư duy xử lý: Chuyển 4 đoạn bullet point thành 3 trụ cột visual</span>
+                                <span class="text-cyan-400 font-medium">SslideDesign Standard</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Attitude & Deadline Commitment -->
+    <section id="commitment" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-xs font-bold uppercase tracking-widest text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-100">
+                    Thái độ & Nguyên tắc làm việc
+                </span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">
+                    Cam kết của tôi khi đồng hành cùng team SslideDesign
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 space-y-3 shadow-sm">
+                    <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center font-bold">
+                        <i data-lucide="search-check" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base">Cẩn thận trong từng chi tiết</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Luôn kiểm tra kỹ căn lề, khoảng cách giữa các phần tử, nhúng font chuẩn và rà soát lỗi chính tả trước khi gửi bài.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 space-y-3 shadow-sm">
+                    <div class="w-10 h-10 rounded-xl bg-cyan-100 text-cyan-600 flex items-center justify-center font-bold">
+                        <i data-lucide="message-square-code" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base">Cởi mở nhận Feedback</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Lắng nghe phản hồi từ khách hàng & team lead với thái độ tích cực, sửa bài nhanh chóng và đảm bảo đúng định hướng yêu cầu.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 space-y-3 shadow-sm">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold">
+                        <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-900 text-base">Trách nhiệm với Deadline</h3>
+                    <p class="text-slate-600 text-xs leading-relaxed">
+                        Chủ động quản lý thời gian, cập nhật tiến độ liên tục, tuyệt đối không trễ hạn dự án đã cam kết với công ty.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Call to Action -->
+    <section id="contact" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center space-y-8">
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
+                Sẵn sàng thực hiện bài <span class="gradient-text">Test Năng Lực</span> cho vị trí Chuyên viên Thiết kế Slide
+            </h2>
+
+            <p class="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+                Tôi rất mong muốn có cơ hội thử sức với một bài brief chạy thử hoặc tham gia buổi trao đổi trực tiếp với SslideDesign.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-4 pt-2">
+                <a href="mailto:email-cua-ban@gmail.com" class="px-8 py-4 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm transition-all shadow-lg shadow-blue-600/30 flex items-center gap-2">
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                    Gửi Mail Liên Hệ Ngay
+                </a>
+                <a href="https://drive.google.com" target="_blank" class="px-8 py-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-bold text-sm transition-all flex items-center gap-2">
+                    <i data-lucide="folder-git-2" class="w-4 h-4 text-cyan-400"></i>
+                    Xem Link Folder Sản Phẩm (Drive / Canva)
+                </a>
+            </div>
+
+            <!-- Candidate Info -->
+            <div class="pt-10 border-t border-slate-800 grid grid-cols-1 sm:grid-cols-3 gap-4 text-left max-w-2xl mx-auto text-xs text-slate-400">
+                <div>
+                    <div class="text-slate-500">Họ và tên ứng viên:</div>
+                    <div class="font-bold text-slate-200 text-sm">[Tên của bạn]</div>
+                </div>
+                <div>
+                    <div class="text-slate-500">Số điện thoại / Zalo:</div>
+                    <div class="font-bold text-slate-200 text-sm">[SĐT của bạn]</div>
+                </div>
+                <div>
+                    <div class="text-slate-500">Vị trí ứng tuyển:</div>
+                    <div class="font-bold text-cyan-400 text-sm">Chuyên viên Thiết kế Slide</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 py-6 border-t border-slate-900 text-center text-xs text-slate-500">
+        <p>© 2026 Interactive Portfolio created for SslideDesign recruitment.</p>
+    </footer>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
